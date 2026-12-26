@@ -1,0 +1,226 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Artificial Intelligence",
+      "question": "What is Artificial Intelligence (AI)?",
+      "answer": "Artificial Intelligence (AI) is a branch of computer science focused on building smart machines capable of performing tasks that typically require human intelligence, such as learning, reasoning, problem-solving, perception, and understanding language."
+    },
+    {
+      "id": 2,
+      "category": "Artificial Intelligence",
+      "question": "How do Narrow AI and General Artificial Intelligence (AGI) differ?",
+      "answer": "Narrow AI (Weak AI) is designed to perform a single specific task—like voice assistants or spam filters—while General AI (AGI) refers to a theoretical system that can understand, learn, and apply intelligence across any intellectual task just like a human."
+    },
+    {
+      "id": 3,
+      "category": "Artificial Intelligence",
+      "question": "What is Natural Language Processing (NLP)?",
+      "answer": "Natural Language Processing (NLP) is a field of AI that helps computers understand, interpret, and generate human language. It powers chatbots, language translators, sentiment analysis, and voice assistants."
+    },
+    {
+      "id": 4,
+      "category": "Artificial Intelligence",
+      "question": "What is Computer Vision?",
+      "answer": "Computer Vision is an AI discipline that enables computers to see, analyze, and extract meaningful information from digital images and videos—used in facial recognition, medical imaging, and self-driving cars."
+    },
+    {
+      "id": 5,
+      "category": "Artificial Intelligence",
+      "question": "What is the Turing Test?",
+      "answer": "Proposed by Alan Turing in 1950, the Turing Test evaluates whether a machine can exhibit intelligent behavior indistinguishable from a human during a text-based conversation."
+    },
+    {
+      "id": 6,
+      "category": "Artificial Intelligence",
+      "question": "What are Generative AI and Large Language Models (LLMs)?",
+      "answer": "Generative AI creates new content like text, images, audio, or code. Large Language Models (LLMs) are deep learning models trained on vast amounts of text to understand context and generate human-like responses."
+    },
+    {
+      "id": 7,
+      "category": "Artificial Intelligence",
+      "question": "How does a chatbot work?",
+      "answer": "A chatbot receives a user's message, preprocesses the text, analyzes its intent or similarity to known questions using NLP or machine learning, and selects or generates the most helpful response."
+    },
+    {
+      "id": 8,
+      "category": "Artificial Intelligence",
+      "question": "What is AI ethics and why is it important?",
+      "answer": "AI ethics involves designing and using AI responsibly by ensuring fairness, transparency, privacy, accountability, and safety so that AI systems do not cause harm or reinforce unfair bias."
+    },
+    {
+      "id": 9,
+      "category": "Machine Learning",
+      "question": "What is Machine Learning (ML)?",
+      "answer": "Machine Learning (ML) is a subset of AI where computers learn patterns from data and improve their performance on a task over time without being explicitly programmed with step-by-step rules."
+    },
+    {
+      "id": 10,
+      "category": "Machine Learning",
+      "question": "What is the difference between AI and Machine Learning?",
+      "answer": "AI is the broader concept of machines mimicking human intelligence, whereas Machine Learning is a specific approach within AI that uses statistical algorithms to learn patterns directly from data."
+    },
+    {
+      "id": 11,
+      "category": "Machine Learning",
+      "question": "What is Supervised Learning?",
+      "answer": "Supervised Learning trains a machine learning model on labeled data, meaning each input comes with a known correct output. Examples include email spam detection and house price prediction."
+    },
+    {
+      "id": 12,
+      "category": "Machine Learning",
+      "question": "What is Unsupervised Learning?",
+      "answer": "Unsupervised Learning works with unlabeled data to discover hidden patterns, groupings, or structures on its own—such as customer segmentation using clustering algorithms."
+    },
+    {
+      "id": 13,
+      "category": "Machine Learning",
+      "question": "What is Reinforcement Learning?",
+      "answer": "Reinforcement Learning is a learning method where an agent interacts with an environment, takes actions, and learns from rewards and penalties—commonly used in robotics and game-playing AI."
+    },
+    {
+      "id": 14,
+      "category": "Machine Learning",
+      "question": "What is Deep Learning?",
+      "answer": "Deep Learning is a subset of Machine Learning that uses multi-layered artificial neural networks inspired by the human brain to automatically learn complex patterns from large datasets like images, audio, and text."
+    },
+    {
+      "id": 15,
+      "category": "Machine Learning",
+      "question": "What is a Neural Network?",
+      "answer": "An artificial neural network is a computing model made of interconnected layers of nodes (neurons) that process inputs, apply weights and activation functions, and learn to make predictions."
+    },
+    {
+      "id": 16,
+      "category": "Machine Learning",
+      "question": "What are overfitting and underfitting?",
+      "answer": "Overfitting happens when a model memorizes the training data too closely and performs poorly on new data. Underfitting happens when a model is too simple to capture the underlying patterns in the data."
+    },
+    {
+      "id": 17,
+      "category": "Machine Learning",
+      "question": "Why do we split data into training and testing sets?",
+      "answer": "Splitting data into training and testing sets lets us train the model on one portion and evaluate how accurately it generalizes to unseen data, helping prevent overfitting."
+    },
+    {
+      "id": 18,
+      "category": "Machine Learning",
+      "question": "What is TF-IDF?",
+      "answer": "TF-IDF stands for Term Frequency–Inverse Document Frequency. It is a numerical statistic that converts text into vectors by giving higher weight to words that are frequent in a specific document but rare across all documents."
+    },
+    {
+      "id": 19,
+      "category": "Machine Learning",
+      "question": "What is Cosine Similarity?",
+      "answer": "Cosine Similarity measures the cosine of the angle between two non-zero vectors. In NLP, it returns a score between 0 and 1 showing how similar two pieces of text are regardless of their length."
+    },
+    {
+      "id": 20,
+      "category": "Machine Learning",
+      "question": "What are Decision Trees and Random Forests?",
+      "answer": "A Decision Tree makes predictions by splitting data through a flowchart of yes/no rules. A Random Forest combines many Decision Trees together to produce more accurate and stable predictions."
+    },
+    {
+      "id": 21,
+      "category": "Python",
+      "question": "Why is Python popular for AI and Data Science?",
+      "answer": "Python is popular for AI and Data Science because it has clean, beginner-friendly syntax, massive community support, and rich libraries like NumPy, Pandas, Scikit-learn, NLTK, TensorFlow, and PyTorch."
+    },
+    {
+      "id": 22,
+      "category": "Python",
+      "question": "What is the difference between a list and a tuple in Python?",
+      "answer": "In Python, a list is mutable (you can add, remove, or change items using square brackets []), while a tuple is immutable (cannot be modified after creation and uses parentheses ())."
+    },
+    {
+      "id": 23,
+      "category": "Python",
+      "question": "What is a Python dictionary?",
+      "answer": "A Python dictionary is a built-in data structure that stores data as key-value pairs inside curly braces {}, allowing very fast lookups by key."
+    },
+    {
+      "id": 24,
+      "category": "Python",
+      "question": "What is a virtual environment in Python?",
+      "answer": "A virtual environment (venv) is an isolated workspace for a Python project that keeps its installed packages and dependencies separate from other projects and the system Python."
+    },
+    {
+      "id": 25,
+      "category": "Python",
+      "question": "What is pip in Python?",
+      "answer": "pip is the official package manager for Python used to install, upgrade, and manage third-party libraries and dependencies from the Python Package Index (PyPI)."
+    },
+    {
+      "id": 26,
+      "category": "Python",
+      "question": "What is Flask?",
+      "answer": "Flask is a lightweight and beginner-friendly Python web framework used to build web applications, REST APIs, and backend servers quickly with minimal boilerplate code."
+    },
+    {
+      "id": 27,
+      "category": "Python",
+      "question": "What is NLTK?",
+      "answer": "NLTK (Natural Language Toolkit) is a leading Python library for working with human language data. It provides tools for tokenization, stop-word removal, stemming, lemmatization, and text classification."
+    },
+    {
+      "id": 28,
+      "category": "Python",
+      "question": "What is Scikit-learn?",
+      "answer": "Scikit-learn is an open-source Python machine learning library that provides simple and efficient tools for data preprocessing, TF-IDF vectorization, classification, regression, and clustering."
+    },
+    {
+      "id": 29,
+      "category": "Data Science",
+      "question": "What is Data Science?",
+      "answer": "Data Science is an interdisciplinary field that combines statistics, programming, and domain knowledge to clean, analyze, visualize, and extract actionable insights from structured and unstructured data."
+    },
+    {
+      "id": 30,
+      "category": "Data Science",
+      "question": "What are NumPy and Pandas used for?",
+      "answer": "NumPy provides fast multi-dimensional arrays and mathematical operations, while Pandas provides DataFrames—table-like structures that make loading, cleaning, and analyzing data effortless."
+    },
+    {
+      "id": 31,
+      "category": "Data Science",
+      "question": "What is data preprocessing and why is it needed?",
+      "answer": "Data preprocessing cleans and transforms raw data—handling missing values, removing duplicates, or normalizing text—because machine learning models perform much better on clean, consistent data."
+    },
+    {
+      "id": 32,
+      "category": "Data Science",
+      "question": "What are tokenization and stop-word removal?",
+      "answer": "Tokenization splits a sentence into individual words (tokens), while stop-word removal filters out common filler words like 'is', 'the', and 'and' so NLP models can focus on meaningful keywords."
+    },
+    {
+      "id": 33,
+      "category": "Technology",
+      "question": "What is an API?",
+      "answer": "An API (Application Programming Interface) is a set of rules that lets two software applications communicate with each other—for example, allowing a web frontend to send a question to a Python Flask backend and receive a JSON answer."
+    },
+    {
+      "id": 34,
+      "category": "Technology",
+      "question": "What is JSON?",
+      "answer": "JSON (JavaScript Object Notation) is a lightweight, human-readable text format for storing and exchanging structured data between a server and a web application using key-value pairs."
+    },
+    {
+      "id": 35,
+      "category": "Technology",
+      "question": "What is the difference between SQL and NoSQL databases?",
+      "answer": "SQL databases store data in structured tables with fixed schemas (like PostgreSQL or MySQL), while NoSQL databases store flexible formats such as JSON documents or key-value pairs (like MongoDB)."
+    },
+    {
+      "id": 36,
+      "category": "Technology",
+      "question": "What is Cloud Computing?",
+      "answer": "Cloud Computing delivers computing services—such as servers, storage, databases, and AI models—over the internet on demand, eliminating the need to buy and maintain physical hardware."
+    },
+    {
+      "id": 37,
+      "category": "Technology",
+      "question": "What is Git and GitHub?",
+      "answer": "Git is a version control system that tracks changes in your source code over time, and GitHub is a cloud platform for hosting Git repositories, collaborating with teams, and showcasing projects."
+    }
+  ]
+}
